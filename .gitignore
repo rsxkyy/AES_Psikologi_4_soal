@@ -1,0 +1,29 @@
+# Rahasia — jangan pernah di-commit
+.env
+*.env
+
+# Artefak Python/Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Konfigurasi lokal Kiro
+.kiro/
+
+# Data & artefak privat (esai mahasiswa, dataset, cache K2, tangkapan layar berisi jawaban)
+_PRIVAT/
+jawaban_uji.csv
+skor_dosen_uji.csv
+k2_cache_soal*.json
+"HASIL PEMADATAN"
+"HASIL PEMILIHAN FEW SHOOT.png"
+"HASIL PENYUSUSNAN PROMPT K0.png"
+
+# File kerja sementara
+_ls.py
+_ls_out.txt
+_inspeksi.py
+_inspeksi_out.txt
+_privatisasi.py
+_privatisasi_out.txt
+_cek_*.py
+_cek_*.txt

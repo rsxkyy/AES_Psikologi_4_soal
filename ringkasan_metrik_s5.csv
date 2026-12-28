@@ -1,0 +1,21 @@
+﻿soal,kondisi,rmse,nrmse,avg_token_input,avg_token_output,reduksi_token_pct,estimasi_biaya_usd,avg_latensi_det,pct_output_valid,wilcoxon_stat,wilcoxon_p,wilcoxon_sig,wilcoxon_ket
+1,K0,3.9734,0.1987,2173.0,2.0,0.0,0.014827,1.061,100.0,,,,Baseline (K0)
+1,K1,3.7354,0.1868,2021.7,2.0,6.96,0.013798,1.254,100.0,374.5,0.0954,False,Tidak berbeda signifikan dari K0
+1,K2-90,3.7212,0.1861,2068.4,2.0,4.81,0.014116,0.905,100.0,472.5,0.0434,True,Berbeda signifikan dari K0
+1,K2-70,3.8025,0.1901,1779.4,2.0,18.11,0.012151,0.717,100.0,794.5,0.626,False,Tidak berbeda signifikan dari K0
+1,K2-50,3.9002,0.195,1488.4,2.0,31.5,0.010172,0.773,100.0,602.5,0.5543,False,Tidak berbeda signifikan dari K0
+2,K0,2.3238,0.1162,2587.5,2.0,0.0,0.017646,0.907,100.0,,,,Baseline (K0)
+2,K1,2.3838,0.1192,2374.5,2.0,8.23,0.016197,0.74,100.0,340.0,0.8578,False,Tidak berbeda signifikan dari K0
+2,K2-90,2.8222,0.1411,2485.5,2.0,3.94,0.016952,1.01,100.0,278.5,0.0437,True,Berbeda signifikan dari K0
+2,K2-70,2.6855,0.1343,2104.5,2.0,18.67,0.014361,0.77,100.0,420.5,0.1211,False,Tidak berbeda signifikan dari K0
+2,K2-50,2.9744,0.1487,1739.5,2.0,32.77,0.011879,0.877,100.0,550.0,0.0062,True,Berbeda signifikan dari K0
+3,K0,5.6088,0.2244,1943.1,2.0,0.0,0.013264,0.804,100.0,,,,Baseline (K0)
+3,K1,6.2891,0.2516,1770.1,2.0,8.9,0.012088,0.788,100.0,173.5,0.0106,True,Berbeda signifikan dari K0
+3,K2-90,5.5211,0.2208,1837.1,2.0,5.46,0.012543,0.803,100.0,147.0,0.4617,False,Tidak berbeda signifikan dari K0
+3,K2-70,5.8952,0.2358,1555.1,2.0,19.97,0.010626,0.698,100.0,316.0,0.4235,False,Tidak berbeda signifikan dari K0
+3,K2-50,4.7995,0.192,1280.1,2.0,34.12,0.008756,0.838,100.0,372.0,0.0022,True,Berbeda signifikan dari K0
+4,K0,7.0877,0.2025,3830.7,2.0,0.0,0.026099,1.008,100.0,,,,Baseline (K0)
+4,K1,6.791,0.194,3631.7,2.0,5.19,0.024746,0.958,100.0,268.5,0.4413,False,Tidak berbeda signifikan dari K0
+4,K2-90,6.8281,0.1951,3685.5,2.0,3.79,0.025113,1.424,100.0,375.0,0.4632,False,Tidak berbeda signifikan dari K0
+4,K2-70,6.9367,0.1982,3285.0,2.0,14.25,0.022389,1.632,100.0,509.5,0.559,False,Tidak berbeda signifikan dari K0
+4,K2-50,7.7148,0.2204,2900.0,2.0,24.29,0.019771,2.501,100.0,613.0,0.0591,False,Tidak berbeda signifikan dari K0
