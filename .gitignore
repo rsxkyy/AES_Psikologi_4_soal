@@ -27,3 +27,7 @@ _privatisasi.py
 _privatisasi_out.txt
 _cek_*.py
 _cek_*.txt
+_audit*
+_patch_*
+_release_notes.md
+_ekstrak_rubrik*
