@@ -29,5 +29,9 @@ _cek_*.py
 _cek_*.txt
 _audit*
 _patch_*
-_release_notes.md
+_release_notes*.md
+_dump*
+_skenario*
+_inventaris*
+_buat_skp6*
 _ekstrak_rubrik*

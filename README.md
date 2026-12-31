@@ -83,6 +83,12 @@ Buka `skp5.ipynb` (Jupyter, VS Code, atau sejenisnya) dan jalankan sel **berurut
 
 Konstanta utama berada pada sel "Environment, Logging, API & Model": `MODEL_NAME`, `TEMPERATURE`, `TOP_P`, `MAX_TOKENS`, `HARGA_INPUT_PER_1K`, `HARGA_OUTPUT_PER_1K` (tarif token OpenRouter, USD per 1.000 token). Rasio pemadatan K2 diatur pada `RASIO_K2`. Hapus berkas cache K2 bila ingin kompresi dihitung ulang.
 
+## skp6 — Eksperimen K3 (pemisahan kontribusi komponen konteks)
+
+`skp6.ipynb` menguji varian pemadatan **K3**: instruksi dan rubrik dipadatkan LLMLingua-2 (dipinjam dari cache K2), sedangkan **contoh penilaian few-shot dibiarkan utuh**. Kondisinya K3-90 / K3-70 / K3-50, dengan label yang sepadan satu-satu dengan K2-90 / K2-70 / K2-50 sehingga hasil keduanya dapat dibandingkan langsung per soal (RMSE, token, reduksi, biaya, Wilcoxon vs K0).
+
+Notebook ini memuat ulang fungsi dan data soal dari `skp5.ipynb` saat runtime, memprioritaskan salinan `_PRIVAT/skp5.ipynb` agar contoh few-shot yang dinilai adalah teks asli; jika hanya versi publik yang tersedia, eksekusi berhenti dengan pesan agar data privat disiapkan lebih dahulu. Berkas privat yang dibaca: `_PRIVAT/skp5.ipynb`, `_PRIVAT/jawaban_uji.csv`, `_PRIVAT/skor_dosen_uji.csv`, `_PRIVAT/k2_cache_soal1–4.json`, serta hasil s5 (`hasil_penilaian_detail_s5.csv`, `ringkasan_metrik_s5.csv`) sebagai baseline pembanding. Keluarannya menggunakan akhiran `_s6`. Ringkasan desainnya: pada K2-50 seluruh konteks berkurang 48,43% karakter, sedangkan pada varian K3-50 (contoh utuh) reduksi konteks diperkirakan 22,05% — notebook mencetak verifikasi total ini dan akan menandai ketika nilainya tidak sesuai harapan.
+
 ## Sitasi
 
 Bila repositori ini dirujuk dalam karya ilmiah, cantumkan URL: https://github.com/rsxkyy/AES_Psikologi_4_soal beserta tanggal akses.
