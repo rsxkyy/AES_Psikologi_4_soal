@@ -18,7 +18,7 @@ Metrik evaluasi: RMSE, NRMSE (ternormalisasi skor maksimum), reduksi token masuk
 
 Parameter inferensi identik pada semua kondisi: `temperature=0`, `top_p=1`, dan batas token keluaran `max_tokens`. Panggilan penilaian juga menetapkan urutan provider OpenRouter ke DeepInfra melalui `extra_body`.
 
-Catatan parameter untuk versi 1.0: saat percobaan berjalan, panggilan API mengirim `max_tokens=150` meskipun konstanta `MAX_TOKENS` tertulis 50. Keluaran model hanya ±2 token (`token_output` bernilai 2 pada seluruh 1.700 baris `hasil_penilaian_detail_s5.csv`), jauh di bawah kedua batas, sehingga selisih ini tidak memengaruhi hasil sama sekali. Kode pada versi saat ini telah dipersatukan memakai `MAX_TOKENS`.
+Catatan parameter untuk versi 1.0: saat percobaan berjalan, panggilan API mengirim `max_tokens=150` meskipun konstanta `MAX_TOKENS` semula tertulis 50. Keluaran model hanya ±2 token (`token_output` bernilai 2 pada seluruh 1.700 baris `hasil_penilaian_detail_s5.csv`), jauh di bawah kedua batas, sehingga selisih ini tidak memengaruhi hasil sama sekali. Kode pada versi saat ini telah dipersatukan memakai `MAX_TOKENS`, yang kini bernilai 150 selaras dengan konfigurasi percobaan. Notebook `skp6.ipynb` (eksperimen K3) memakai nilai 150 yang sama.
 
 ## Berkas penting
 
